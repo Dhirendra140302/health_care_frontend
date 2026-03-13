@@ -1,53 +1,169 @@
-# Healthcare Management System - Frontend
+# 🏥 Health Care Management System – Frontend
 
-React-based frontend for the Healthcare Management System.
+A **React.js frontend application** for a Health Care Management System that allows **patients, doctors, and administrators** to manage appointments, medical records, and user authentication through a modern web interface.
 
-## Features
-- User authentication (Login/Register)
-- Role-based dashboards (Patient, Doctor, Admin)
-- Appointment booking with calendar
-- Medical history viewing
-- Protected routes with JWT authentication
+This application communicates with the **Spring Boot Backend API** to provide a complete **full-stack healthcare solution**.
 
-## Tech Stack
-- React 18
-- React Router v6
-- Material-UI
-- Axios for API calls
-- React Calendar
+---
 
-## Getting Started
+# 🚀 Tech Stack
 
-1. Install dependencies:
+* **React.js**
+* **JavaScript (ES6+)**
+* **HTML5**
+* **CSS3**
+* **Axios (API Communication)**
+* **React Router**
+* **JWT Authentication**
+* **REST API Integration**
+
+---
+
+# 📌 Features
+
+✔ User Registration
+✔ User Login Authentication
+✔ JWT Token Based Authorization
+✔ Admin Dashboard
+✔ Doctor Dashboard
+✔ Patient Dashboard
+✔ Book Doctor Appointment
+✔ View Medical History
+✔ Protected Routes
+✔ Error Handling with ErrorBoundary
+
+---
+
+# 📁 Project Structure
+
+```
+src
+│
+├── api
+│   └── api.js
+│
+├── components
+│   ├── Navbar.js
+│   ├── Sidebar.js
+│   ├── ProtectedRoute.js
+│   └── ErrorBoundary.js
+│
+├── pages
+│   ├── admin
+│   │   └── AdminDashboard.js
+│   │
+│   ├── auth
+│   │   ├── Login.js
+│   │   └── Register.js
+│   │
+│   ├── doctor
+│   │   └── DoctorDashboard.js
+│   │
+│   └── patient
+│       ├── PatientDashboard.js
+│       ├── BookAppointment.js
+│       └── MedicalHistory.js
+│
+├── App.js
+├── index.js
+└── index.css
+```
+
+---
+
+# 🔗 Backend API
+
+This frontend connects to the **Spring Boot backend**:
+
+Backend Repository
+https://github.com/Dhirendra140302/health_care_backend
+
+---
+
+# ⚙️ Installation & Setup
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/Dhirendra140302/health_care_frontend.git
+```
+
+---
+
+### 2️⃣ Navigate to the project
+
+```bash
+cd health_care_frontend
+```
+
+---
+
+### 3️⃣ Install dependencies
+
 ```bash
 npm install
 ```
 
-2. Configure environment:
-```bash
-cp .env.example .env
-```
+---
 
-3. Start development server:
+### 4️⃣ Run the application
+
 ```bash
 npm start
 ```
 
-The app will open at http://localhost:3000
+Application will start on:
 
-## Available Scripts
+```
+http://localhost:3000
+```
 
-- `npm start` - Run development server
-- `npm build` - Build for production
-- `npm test` - Run tests
+---
 
-## Known Issues
+# 🔐 Authentication Flow
 
-- 17 npm vulnerabilities in development dependencies (react-scripts)
-- These are dev-time only and don't affect production builds
-- Consider migrating to Vite for better security and performance
+1. User logs in via **Login page**
+2. Backend returns **JWT Token**
+3. Token stored in **localStorage**
+4. Token attached to API requests using **Axios**
+5. Protected routes restrict unauthorized access
 
-## API Integration
+---
 
-The frontend connects to the Spring Boot backend at `http://localhost:8086/api` by default.
-Configure via `REACT_APP_API_URL` in `.env` file.
+# 🖥 Dashboards
+
+### Admin Dashboard
+
+* Manage system users
+* Monitor system activity
+
+### Doctor Dashboard
+
+* View appointments
+* Manage consultations
+
+### Patient Dashboard
+
+* Book appointments
+* View medical history
+
+---
+
+# 🧪 Testing
+
+The application can be tested using:
+
+* Backend REST APIs
+* Postman
+* Browser Interface
+
+---
+
+# 👨‍💻 Author
+
+**Dhirendra Yadav**
+
+GitHub
+https://github.com/Dhirendra140302
+
+
